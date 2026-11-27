@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Shruti Singh Kushwah
 
-<!--
-**shruti18sk/shruti18sk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Python Developer | Machine Learning | Computer Vision | Generative AI
 
-Here are some ideas to get you started:
+I'm an aspiring AI & Python Developer interested in building practical applications using Machine Learning, Computer Vision and Generative AI. I enjoy experimenting with new technologies, solving problems and turning ideas into working applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech Stack
+
+**Languages:** Python, SQL
+
+**Machine Learning & Data Science:** Scikit-learn, Pandas, NumPy
+
+**Computer Vision:** OpenCV, Image Processing, Face Recognition
+
+**AI & GenAI:** LLMs, RAG, Gemini, Hugging Face, LangChain
+
+**Frameworks:** FastAPI, Streamlit, Gradio
+
+**Tools & Databases:** Git, GitHub, Jupyter Notebook, SQLite
+
+---
+
+## Featured Projects
+
+- [AI Shopping Agent](https://github.com/shruti18sk/Shopping-Agent) — AI-powered shopping assistant with product search, image-based discovery and product comparison.
+- [Aircraft Engine Predictive Maintenance](https://github.com/shruti18sk/Aircraft-Engine-Predictive-Maintenance-using-Machine-learning) — Machine learning approach to aircraft engine predictive maintenance.
+- [AI Feedback Analyser](https://github.com/shruti18sk/AI-Feedback-Analyser) — AI-powered customer feedback analysis and insight extraction.
+- [Telecom RAG Project](https://github.com/shruti18sk/telecom-rag-project) — Domain-specific Retrieval-Augmented Generation application.
+- [Face Recognition Project](https://github.com/shruti18sk/Face-Recognition-Project) — Face recognition using embeddings and similarity-based matching.
+- [Text Summarizer](https://github.com/shruti18sk) — Text summarization using transformer-based models.
+
+---
+
+## Currently Exploring
+
+- Agentic AI & AI Agents
+- Machine Learning
+- Computer Vision
+- Generative AI & LLMs
+- Retrieval-Augmented Generation
+
+---
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shruti18sk&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shruti18sk&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## Connect
+
+[GitHub](https://github.com/shruti18sk)
+
+*Learning and building with AI.*
