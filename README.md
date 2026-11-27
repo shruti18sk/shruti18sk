@@ -1,4 +1,4 @@
-![GitHub Banner](banner.png)
+![GitHub Banner](github_banner.gif)
 # Hi, I'm Shruti Singh Kushwah
 
 ### AI & Python Developer | Machine Learning | Computer Vision | Generative AI
