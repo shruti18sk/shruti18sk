@@ -29,7 +29,7 @@ I'm an aspiring AI & Python Developer interested in building practical applicati
 - [Aircraft Engine Predictive Maintenance](https://github.com/shruti18sk/Aircraft-Engine-Predictive-Maintenance-using-Machine-learning) — Machine learning approach to aircraft engine predictive maintenance.
 - [AI Feedback Analyser](https://github.com/shruti18sk/AI-Feedback-Analyser) — AI-powered customer feedback analysis and insight extraction.
 - [Telecom RAG Project](https://github.com/shruti18sk/telecom-rag-project) — Domain-specific Retrieval-Augmented Generation application.
-- [Face Recognition Project](https://github.com/shruti18sk/Face-Recognition-Project) — Face recognition using embeddings and similarity-based matching.
+- [Advanced_Face Recognition](https://github.com/shruti18sk/Advanced-Face-Recognition) — Embedding-based face recognition with threshold evaluation.
 - [Text Summarizer](https://github.com/shruti18sk) — Text summarization using transformer-based models.
 
 ---
