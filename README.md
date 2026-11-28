@@ -48,7 +48,7 @@ I'm an aspiring AI & Python Developer interested in building practical applicati
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shruti18sk&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shruti18sk&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shruti18sk&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook)
 
 ---
 
