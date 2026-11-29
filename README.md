@@ -25,7 +25,7 @@ I'm an aspiring AI & Python Developer interested in building practical applicati
 
 ## Featured Projects
 
-- [AI Shopping Agent](https://github.com/shruti18sk/Shopping-Agent) — AI-powered shopping assistant with product search, image-based discovery and product comparison.
+- [Aura — AI Shopping Assistant](https://github.com/shruti18sk/Aura-AI-Shopping-Assistant) — AI-powered shopping assistant with natural-language product search, image-based discovery, product ratings and order management.
 - [Aircraft Engine Predictive Maintenance](https://github.com/shruti18sk/Aircraft-Engine-Predictive-Maintenance-using-Machine-learning) — Machine learning approach to aircraft engine predictive maintenance.
 - [AI Feedback Analyser](https://github.com/shruti18sk/AI-Feedback-Analyser) — AI-powered customer feedback analysis and insight extraction.
 - [Telecom RAG Project](https://github.com/shruti18sk/telecom-rag-project) — Domain-specific Retrieval-Augmented Generation application.
